@@ -14,7 +14,7 @@ La carpeta `docs/` es la fuente del sitio Jekyll y coincide con la carpeta que d
 Las imágenes se insertan con Liquid y `relative_url`, por ejemplo:
 
 ```liquid
-![Gráfico CMS]({{ '/assets/images/cuota_cms.png' | relative_url }})
+![Gráfico CMS]({{ 'docs\assets\images\cuota_cms.png' | relative_url }})
 ```
 
 ## Ejecutar en Windows (PowerShell integrado de VS Code)
