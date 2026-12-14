@@ -24,8 +24,6 @@ description: >- # this means to ignore newlines until "baseurl:"
   Blog personal sobre administración de sistemas, redes, programación y tecnología.
 baseurl: "/blog_Victor_IAW" # the subpath of your site, e.g. /blog
 url: "https://vvvrome.github.com" # the base hostname & protocol for your site, e.g. http://example.com
-author:
-  name: "Victor Moreno Romero"
 github_username:  vvvrome
 
 # Build settings
