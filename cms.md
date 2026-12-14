@@ -79,7 +79,7 @@ Según [W3Techs, estadísticas de uso de sistemas de gestión de contenidos](htt
 | 4 | [Squarespace](https://www.squarespace.com/) | 3,6 % | 2,4 % |
 | 5 | [Joomla](https://www.joomla.org/) | 1,6 % | 1,1 % |
 
-![Gráfico de barras con la cuota de mercado de los cinco CMS principales](docs\assets\images\cuota_cms.png)
+![Gráfico CMS]({{ 'docs\assets\images\cuota_cms.png' | relative_url }})
 
 **Cómo interpretar los datos:** la columna «Cuota entre sitios con CMS identificado» compara los CMS entre sí. La última columna representa la proporción sobre todos los sitios web observados, incluidos aquellos cuyo CMS no se ha identificado. Por eso las dos cifras de cada plataforma son distintas.
 
