@@ -19,8 +19,11 @@
 # in the templates via {{ site.myvariable }}.
 
 title: "Victor Moreno Romero | Blog Tecnico"
+
 description: "Blog personal sobre administración de sistemas, redes, programación y tecnología."
+
 author: "Victor Moreno Romero"
+
 email: ""
 github_username: vvvrome
 baseurl: "/blog_Victor_IAW" # the subpath of your site, e.g. /blog
